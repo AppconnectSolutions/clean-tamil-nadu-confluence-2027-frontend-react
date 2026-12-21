@@ -1,3 +1,4 @@
+import { imageUrl } from '../utils/assets';
 
 import React from 'react';
 import { useLocation } from 'react-router-dom';
@@ -98,7 +99,7 @@ export function SiteHeader() {
           <a className="brand" href="#/" onClick={closeMenus}>
             <img
               className="brand-mark"
-              src="/assets/images/mark.svg"
+              src={imageUrl("mark.svg")}
               alt=""
               width="44"
               height="44"
@@ -236,7 +237,7 @@ export function SiteFooter() {
           <a className="brand brand-footer" href="#/">
             <img
               className="brand-mark"
-              src="/assets/images/mark.svg"
+              src={imageUrl("mark.svg")}
               alt=""
               width="44"
               height="44"
