@@ -47,6 +47,12 @@ body {
 
 body.home { padding-top: 0; }
 
+html:lang(ta) main,
+html:lang(ta) .site-header,
+html:lang(ta) .site-footer {
+  overflow-wrap: anywhere;
+}
+
 img { max-width: 100%; display: block; }
 
 a { color: var(--forest-700); }
@@ -739,6 +745,12 @@ body.home .masthead.scrolled .brand-text em { color: var(--gold-deep); }
   color: var(--forest-950);
   font-size: clamp(3rem, 5.6vw, 5.6rem);
   line-height: 0.98;
+}
+
+html:lang(ta) .about-cover-copy h1 {
+  max-width: 100%;
+  font-size: clamp(2.4rem, 4vw, 3.8rem);
+  line-height: 1.15;
 }
 
 .about-cover-copy .lede {
@@ -1981,6 +1993,13 @@ dialog::backdrop { background: rgba(7, 22, 16, 0.62); }
 
 @media (max-width: 1040px) {
   .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+  html:lang(ta) .header-inner { gap: 8px; }
+  html:lang(ta) .brand { min-width: 0; }
+  html:lang(ta) .lang-switch button {
+    padding-right: 6px;
+    padding-left: 6px;
+    font-size: 0.76rem;
+  }
   .site-nav {
     display: none;
     position: absolute;
@@ -2049,7 +2068,7 @@ dialog::backdrop { background: rgba(7, 22, 16, 0.62); }
   .about-cover-copy h1 { max-width: 100%; overflow-wrap: anywhere; }
   html:lang(ta) .about-cover-copy h1 {
     font-size: clamp(1.9rem, 8vw, 2.4rem);
-    overflow-wrap: normal;
+    overflow-wrap: anywhere;
   }
   .about-cover-photo { aspect-ratio: 4 / 3; border-radius: 22px 22px 78px 22px; }
   .about-page .section-head { grid-template-columns: minmax(0, 1fr); min-width: 0; }
