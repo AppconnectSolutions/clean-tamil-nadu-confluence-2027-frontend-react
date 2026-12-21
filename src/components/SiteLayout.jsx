@@ -2,7 +2,7 @@ import { imageUrl } from '../utils/assets';
 
 import React from 'react';
 import { useLocation } from 'react-router-dom';
-import { useLanguage } from '../i18n/Language';
+import { TranslatedMarkup, useLanguage } from '../i18n/Language';
 import ta from '../i18n/ta.json';
 
 export function SiteHeader() {
@@ -91,6 +91,7 @@ export function SiteHeader() {
   };
 
   return (
+    <TranslatedMarkup>
     <div className="masthead" ref={mastheadRef}>
       <header className="site-header">
         <div className="wrap header-inner">
@@ -222,12 +223,14 @@ export function SiteHeader() {
         </div>
       </header>
     </div>
+    </TranslatedMarkup>
   );
 }
 
 
 export function SiteFooter() {
   return (
+    <TranslatedMarkup>
     <footer className="site-footer">
 
       <div className="wrap footer-grid">
@@ -312,5 +315,6 @@ export function SiteFooter() {
       </div>
 
     </footer>
+    </TranslatedMarkup>
   );
 }
